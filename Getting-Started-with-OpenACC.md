@@ -3,5 +3,3 @@ Most of the participants are new to OpenACC.  So how do you prepare yourself to 
 * Alistair Hart gave the following [Introduction to OpenACC at EuroHack15](https://github.com/fomics/EuroHack15/blob/master/doc/intro_to_OpenACC_at_EuroHack.pdf).  This is part of a much more comprehensive [Introduction to OpenACC](https://github.com/fomics/EuroHack15/blob/master/doc/cray_openacc_training_cscs.pdf).
 
 * [OpenACC Programming and Best Practices Guide](https://www.openacc.org/sites/default/files/inline-files/OpenACC_Programming_Guide_0.pdf) Thanks to Jeff Larkin for putting this together.
-
-* [qwikLABS account for "OpenACC - 2X in 4 Steps in Fortran" online tutorial](spl-nvlabs.qwiklab.com).  Many thanks to NVIDIA for providing credits for all mentors and participants (you should receive an email invitation)
