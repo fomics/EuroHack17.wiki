@@ -1,0 +1,5 @@
+Serpiano is located on a high hill above the Lake of Lugano, on the shore across from the city of Lugano.  It is quite isolated at there are only two direct buses per day to/from the train station at Mendresio (please consult www.sbb.ch).
+
+We will provide a bus on Sun. 18:30, from Palazzo dei Congressi, Lugano, directly to Hotel Serpiano.  If you attend the ice-breaker (above) we will safely lead you to the bus stop.  Should you arrive on Monday morning, there is a bus to Hotel Serpiano from Mendresio at 9:00.  If arriving by car, Hotel Serpiano has extensive free parking.  We are hoping these possibilities will cover most of your needs, but if you are arriving at another time without a car, please contact me so we can organize a pickup.
+
+For your return:  we will provide a bus from Hotel Serpiano back to Lugano main station at roughly 14:00 on Friday, Sep. 8. The exact time will depend on your flight/train times (please provide these at registration).  There are buses back from Hotel Serpiano every weekday (including Friday) at 17:30 to Mendresio (arrival 18:00).  In addition, there may be some free spaces in the cars of the locally-based participants.
