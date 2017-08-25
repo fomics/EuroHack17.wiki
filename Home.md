@@ -7,7 +7,7 @@ This page contains material for the EuroHack17 OpenACC hackathon, held Sep 4-8, 
 [[Logistics:  Where is Serpiano?]]
 
 ****
-[Program Sep 4-8, 2017](https://github.com/fomics/EuroHack16/blob/master/doc/Program_EuroHack_4-8_SEP_2017.pdf)
+[Program Sep 4-8, 2017](https://github.com/fomics/EuroHack17/blob/master/doc/Program_EuroHack_4-8_Sep_2017.pdf)
 
 [[Logging into CSCS machines]]
 
