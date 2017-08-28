@@ -65,8 +65,11 @@ If you are working with the PGI compiler, one would first have to change the env
 By default this will give you the already outdated PGI 16.9 compiler.  The latest compiler in our possession can be loaded with:
 
 `module rm cray-libsci_acc`
+
 `module use /apps/common/UES/pgi/17.4/modulefiles`
+
 `module rm pgi ; module load pgi64`
+
 `export PGI_VERS_STR=17.4`
 
 Finally, code will only be compiled for GPUs if the following module is loaded:
