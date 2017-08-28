@@ -61,7 +61,16 @@ If you are working with the PGI compiler, one would first have to change the env
 
 `module switch PrgEnv-cray PrgEnv-pgi`
 
-`module switch pgi pgi/16.3.0`
+By default this will give you the already outdated PGI 16.9 compiler.  The latest compiler in our possession can be loaded with:
+
+`module rm cray-libsci_acc`
+`module use /apps/common/UES/pgi/17.4/modulefiles`
+`module rm pgi ; module load pgi64`
+`export PGI_VERS_STR=17.4`
+
+Finally, code will only be compiled for GPUs if the following module is loaded:
+
+`module load craype-accel-nvidia60`
 
 The compiler programming environments on the Cray XC30 provides convenient wrappers that you
 can use for compilation, and these wrappers ensure that any libraries and header files that you have
@@ -81,16 +90,15 @@ code:
 
 `ftn -O2 mpiexercise1.f90 -o myexe1`
 
-For GPU compilation and execution you need to the load the following module:
+As mentioned, for GPU compilation and execution you need to the load the following module:
 
-`module load craype-accel-nvidia35`
+`module load craype-accel-nvidia60`
 
 ### Running your code
 
 In order to run your code you will need to get an allocation of processors from the batch system. The
 mentors will help you generate batch submission scripts. For basic development an interactive
-session can be started on the internal login nodes of Piz Daint. We use the “salloc” command for this
-purpose (salloc only works if you are logged in to the internal login nodes).
+session can be started on the internal login nodes of Piz Daint. 
 
 When we have been granted a set of processors, we then use the “srun” command to launch jobs
 on the compute nodes, and the flags that you pass to srun differ depending upon whether you are
@@ -99,17 +107,19 @@ running MPI or OpenMP parallel applications.
 When you have finished your practical you should exit the “salloc” session by typing “exit” so that
 your processors are returned back to the pool.
 
-Before the EuroHack, you will have to compete for the default queue:
+Before the EuroHack, you will have to compete for the debug queue:
 
-`salloc --ntasks=16 --time=01:00:00`
+`salloc --partition=debug --ntasks=16 --time=01:00:00`
 
 ### Launching MPI jobs
 
-During the EuroHack we will have a special reservation on the machine “eurohack” which is only
-available to the our accounts. For development you should use only few processors, e.g., max. 16.
+During the EuroHack we will have a special reservation “eurohack” on the machine  which is only
+available to the our hckXX accounts. For development you should use only few processors, e.g., max. 16.
 You should therefore issue the following command which will give you 16 processors for up to 1 hour:
 
-`salloc --res=hackathon --ntasks=16 --time=01:00:00`
+`salloc --res=eurohack --ntasks=16 --time=01:00:00`
+
+If you have a CSCS account:  we encourage you to use it to avoid losing potentially valuable work at the end of EuroHack17.  However, you will not be able to use the 'eurohack' reservation, and must continue to use the 'debug' partition.
 
 You will then have your prompt returned after a message such as the following:
 
@@ -130,7 +140,7 @@ common configuration (but by no means always the most efficient one!) is to run 
 per node, and 8 threads on the 8 cores of the Intel Sandybridge socket. E.g., for 4 processes each
 with 8 threads, you would use:
 
-`salloc --res=hackathon --nodes=4 --time=01:00:00`
+`salloc --res=eurohack --nodes=4 --time=01:00:00`
 
 and you will then be given back your prompt.
 
