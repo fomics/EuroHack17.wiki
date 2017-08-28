@@ -17,8 +17,6 @@ This page contains material for the EuroHack17 OpenACC hackathon, held Sep 4-8, 
 
 [[Performance Profiling]]
 
-[[Compiling with Latest Compilers]]
-
 ****
 ## Resources:
 * [SLACK](https://eurohack17.slack.com)
