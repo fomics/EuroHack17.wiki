@@ -1,6 +1,6 @@
 ## Programming Environment for EuroHack17
 
-Your account will be given to you either by the project lead or one of the project mentors in early June.
+Your account will be given to you either by the project lead or one of the project mentors in late August.
 
 ### Accessing CSCS systems - the front end node Ela
 
@@ -35,8 +35,9 @@ long periods of time.  Please use $SCRATCH, which points to your subdirectory in
 CSCS uses the module command to change your programming environment.
 If you issue the command `module list` you will see your currently loaded modules. If you issue the command `module avail` you see all of the available modules that you can load.  If you want to load a module then issue the command `module load <modulename>` for some <modulename>, for example,
 
-`module load scalasca`
+`module load daint-gpu`
 
+loads the environment which is specific to Daint GPU nodes (where we will work all week)
 For a simple description of what a module provides use `module help <modulename>`
 
 ###Compilation Environment
