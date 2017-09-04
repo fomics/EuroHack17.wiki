@@ -78,7 +78,7 @@ For this Hackathon NVIDIA has provided the latest 17.7 compiler in Dave Norton's
 
 `export MODULEPATH=/users/norton/.modules:$(MODULEPATH)`
 
-`module switch pgi pgi/17.7.home`
+`module switch pgi/17.7.home`
 
 Finally, code will only be compiled for GPUs if the following module is loaded:
 
