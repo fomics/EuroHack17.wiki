@@ -76,7 +76,7 @@ For this Hackathon NVIDIA has provided the latest 17.7 compiler in Dave Norton's
 
 `module rm cray-libsci_acc`
 
-`export MODULEPATH=/users/norton/.modules:$(MODULEPATH)`
+`export MODULEPATH=/users/norton/.modules:$MODULEPATH`
 
 `module switch pgi/17.7.home`
 
