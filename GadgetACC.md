@@ -1,5 +1,5 @@
 **GadgetACC** addressed the GPU-acceleration of **Gadget** is a cosmological, highly optimized and fully OpenMP/MPI parallelized TreePM-MHD-SPH code and one of the most often used code for performing cosmological simulations within the astrophysics community world wide. It has been used to perform the most successful dark matter only (MILLENIUM) as well as the largest, hydro-dynamical (Magneticum) simulation where various astrophysical processes are additionally followed on top of gravity. Gadget3 is written in C and contains almost 200.000 lines of code.
 
-At EuroHack the GadgetACC team accelerated two Gadget components which take most of the computational time:  FFT and TreeWalk, which in turn are used for smoothed particle hydrodynamics (SPH), stellar feedback, black hole treatment, transport and PM gravity.
+At EuroHack the GadgetACC team accelerated two Gadget components which take most of the computational time:  FFT and TreeWalk, which in turn are used for smoothed particle hydrodynamics (SPH), stellar feedback, black hole treatment, transport, Peano interpolation and particle-mesh gravity.
 
 [Final presentation](https://github.com/fomics/EuroHack17/blob/master/final/GadgetACC.pdf)
