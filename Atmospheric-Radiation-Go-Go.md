@@ -1,0 +1,6 @@
+**Atmospheric Radiation GO GO** addressed the acceleration of the RRTMGP package currently under development.  The code computes radiative fluxes for atmospheric models at essentially all scales. It's important because those fluxes are the fuel for all atmospheric motions and changes in those fluxes drive climate change, so codes like this are used by essentially every climate, weather, or process model used in the atmospheric sciences.  At the same time predecessor codes are quite computationally expensive -- they normally comprise 10-20% of the wall-clock time used by atmospheric models even though
+they're run at greatly reduced temporal resolution compared to other processes. So the potential community is large and an accelerated code would be very valuable. The ICON model community, for example, is waiting impatiently for a fast and complete implementation.
+
+The team ported the three central components of RRTMGP to OpenACC:  long-wave and short-wave radiation, and gas optics.  
+
+[Final presentation](https://github.com/fomics/EuroHack17/blob/master/final/AtmRadGoGo.pdf)
