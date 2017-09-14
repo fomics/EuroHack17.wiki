@@ -20,7 +20,7 @@ The teams were expected to draft a strategy **before the hackathon** for porting
 
 Surprisingly most of the participants did _not_ hear about the hackathon through CSCS announcements or event page, or the ORNL hackathon page, a surprise for us.  12 out of 20 reported essentially "word of mouth".  
 
-_Organizer's note: this year, in contrast to 2016, we made an extensive effort to "spread the word" by notifying colleagues about the hackathon, and also suggesting it directly to teams we felt had good promise for GPUs.  This made all the difference: 15 applications in 2017 (10 accepted) compared to 5 applications in 2016 (5 accepted).  We will continue this "full court press" for the next hackathon._
+_(Organizer's note: this year, in contrast to 2016, we made an extensive effort to "spread the word" by notifying colleagues about the hackathon, and also suggesting it directly to teams we felt had good promise for GPUs.  This made all the difference: 15 applications in 2017 (10 accepted) compared to 5 applications in 2016 (5 accepted).  We will continue this "full court press" for the next hackathon.)_
 
 The questions about the hackathon itself were simple.
 
