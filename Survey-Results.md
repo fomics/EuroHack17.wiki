@@ -67,7 +67,7 @@ The scrums are always a topic in the surveys, and this year was no exception:
 
 _(Organizer's note:  acting on these repeated comments, the number of scrums has gone down from a total 7-8 to 3 this year, with two of those being brief "here are the problems we are encountering" formats.  I did get the impression this year that the parallel programming experience level has now become so high, all the teams wanted to do was work straight through the day.  Shall we consider reducing the number of scrums even further?)_
 
-There was other feedback we can sympathize with, but which would be hard to implemented in practice:
+There was other feedback we can sympathize with, but which would be hard to implement in practice:
 
 >  Placing more focus on CUDA, or providing dedicated sessions for detailed GPU programming. This may call for a continous planning throughout the year. 
 
@@ -77,8 +77,7 @@ There were a couple of comments about the mentors:
 
 > mentors lack some detailed C++ experience/knowledge of cuda limitations 
 
-_Organizer's note: Unfortunately it is really hard to get mentors for these events, and we try make it clear that they are financing their own travel, come with a variety of skills, and we try our best to map those skills to the projects which have been accepted._  
-
+_(Organizer's note: Unfortunately it is really hard to get mentors for these events. We try make it clear that they are financing their own travel, come with a variety of skills, and we try our best to map those skills to the projects which have been accepted.)_  
 
 The remoteness of the venue also raised a couple of responses:
 
@@ -88,7 +87,7 @@ The remoteness of the venue also raised a couple of responses:
 
 >  A meeting place where you can actually go somewhere else for dinner and have more choice
 
-_Organizer's note: this was also a cause of concern with us.  The hackathon organization team felt the seclusion would be conducive to a focussed effort (it was), and we were happy to get some positive feedback also (above).  But the main problem is getting the local mentors to the venue and back home at night.  For this reason alone, we will probably hold future hackathons in a more practical location next time, either in central Lugano or Zurich, close to the CSCS mentors._
+_(Organizer's note: this was also a cause of concern with us. When we proposed the Serpiano option, the hackathon organization team felt the seclusion would be conducive to a focussed effort (it was), and we were happy to get some positive feedback also (above).  But the main problem is getting the local mentors to the venue and back home at night.  For this reason alone, we will probably hold future hackathons in a more practical location next time, either in central Lugano or Zurich, close to the CSCS mentors.)_
 
 Several comments were specific to the hotel:
 
@@ -98,15 +97,15 @@ Several comments were specific to the hotel:
 
 >  More unhealthy snacks 
 
-_Organizer's note: we were happy that the catering was quite healthy, but it would have been nice to have more than just apples in the afternoon (an orange or two would have been a welcome change).  We will pass the above commentary on to the hotel_
+_(Organizer's note: to the hotel's credit the catering was quite healthy, but it would have been nice to have more than just apples in the afternoon (an orange or two would have been a welcome change).  We will pass the above commentary on to the hotel.)_
 
-Also there was feedback about the network:
+Also there was feedback about the hotel's wireless network:
 
 >  Internet connection was a problem from time to time, sorry I cannot think of anything else... 
 
->  wifi and may be mentors with not only HPC tools expertise but also algorithmic experts from domains 
+>  wifi...
 
-_Organizer's note:  this was a surprise to us.  The hotel had had connectivity problems in past events, but this year had a dedicated fiber channel installed.  We tested this well in advance and found excellent throughput.  The topic also did not come up during the hackathon, as it had frequently in past events._
+_(Organizer's note:  this was a surprise to us.  The hotel had had connectivity problems in past events, but this year had a dedicated fiber channel installed.  We tested this well in advance and found excellent throughput.  The topic also did not come up during the hackathon, as it had frequently in past events in Serpiano.)_
 
 We were ecstatic about following numerical results:
 
