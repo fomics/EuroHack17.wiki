@@ -47,9 +47,35 @@ But the commentary in the suggested improvements (below) indicates that the venu
 ### Tell us something we could improve:
 
 
-There were some key messages and great suggestions for us:
+There were some great suggestions for us, which we will incorporate into future hackathons:
 
->  To say something, I would say introduce the experts to everyone the first day 
+>  To say something, I would say introduce the experts to everyone the first day
+
+>  List compiler vendor limitations 
+
+>  Pre-organisation - sharing information about the goals, current status and the code of the participants.
+
+>  If anything, I would say that the schedule on the last day was not optimal, as the final presentations need some time and then people had to hurry to grab some lunch before catching the bus. A more relaxed closing would have been nicer. 
+
+The scrums are always a topic in the surveys, and this year was no exception:
+
+>  less scrums, I think a presentation at the beginning and a presentation at the end are sufficient 
+
+>  I like the idea of the scrums but I didn't get much out of them, honestly. 
+
+_Organizer's note:  acting on these repeated comments, the number of scrums has gone down from a total 7-8 to 3 this year, with two of those being brief "here are the problems we are encountering" formats.  I did get the impression this year that the parallel programming experience level has now become so high, all the teams wanted to do was work straight through the day.  Shall we consider reducing the number of scrums even further? _
+
+There was other feedback we can sympathize with, but which would be hard to implemented in practice:
+
+>  Placing more focus on CUDA, or providing dedicated sessions for detailed GPU programming. This may call for a continous planning throughout the year. 
+
+There were a couple of comments about the mentors:
+
+> may be mentors with not only HPC tools expertise but also algorithmic experts from domains
+
+> mentors lack some detailed C++ experience/knowledge of cuda limitations 
+
+_Organizer's note: Unfortunately it is really hard to get mentors for these events, and we try make it clear that they are financing their own travel, come with a variety of skills, and we try our best to map those skills to the projects which have been accepted._  
 
 
 The remoteness of the venue also raised a couple of responses:
@@ -80,7 +106,12 @@ Also there was feedback about the network:
 
 _Organizer's note:  this was a surprise to us.  The hotel had had connectivity problems in past events, but this year had a dedicated fiber channel installed.  We tested this well in advance and found excellent throughput.  The topic also did not come up during the hackathon, as it had frequently in past events._
 
+We were ecstatic about following numerical results:
 
+### How would you rate your overall experience at the EuroHack17 (5=best, 1=poor)
 
- (compare with suggestions f
-/wrong, how they would rate the hackathon overall, and whether they would recommend it.  
+4.58
+
+### How likely are you to recommend and/or attend a future hackathon? (5 = very likely, 1=unlikely)
+
+4.60
