@@ -65,7 +65,7 @@ The scrums are always a topic in the surveys, and this year was no exception:
 
 >  I like the idea of the scrums but I didn't get much out of them, honestly. 
 
-_Organizer's note:  acting on these repeated comments, the number of scrums has gone down from a total 7-8 to 3 this year, with two of those being brief "here are the problems we are encountering" formats.  I did get the impression this year that the parallel programming experience level has now become so high, all the teams wanted to do was work straight through the day.  Shall we consider reducing the number of scrums even further? _
+_(Organizer's note:  acting on these repeated comments, the number of scrums has gone down from a total 7-8 to 3 this year, with two of those being brief "here are the problems we are encountering" formats.  I did get the impression this year that the parallel programming experience level has now become so high, all the teams wanted to do was work straight through the day.  Shall we consider reducing the number of scrums even further?)_
 
 There was other feedback we can sympathize with, but which would be hard to implemented in practice:
 
