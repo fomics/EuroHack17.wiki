@@ -87,6 +87,11 @@ The remoteness of the venue also raised a couple of responses:
 
 >  A meeting place where you can actually go somewhere else for dinner and have more choice
 
+>  I'm note sure the choice of the isolated location is the best one considered the logistic problems and limited benefits. 
+
+> Also, remote venue made travel difficult for some local collborators who didn't wish to stay overnight. 
+
+
 _(Organizer's note: this was also a cause of concern with us. When we proposed the Serpiano option, the hackathon organization team felt the seclusion would be conducive to a focussed effort (it was), and we were happy to get some positive feedback also (above).  But the main problem is getting the local mentors to the venue and back home at night.  For this reason alone, we will probably hold future hackathons in a more practical location next time, either in central Lugano or Zurich, close to the CSCS mentors.)_
 
 Several comments were specific to the hotel:
@@ -95,7 +100,13 @@ Several comments were specific to the hotel:
 
 >  More variety of soft drinks would be nice 
 
->  More unhealthy snacks 
+>  More unhealthy snacks
+
+>  Cookies during the afternoon sessions 
+
+>  better coffee (preferable with coffee machine), a bit more snacks and fruits 
+
+>  Waiting on food was rough. 
 
 _(Organizer's note: to the hotel's credit the catering was quite healthy, but it would have been nice to have more than just apples in the afternoon (an orange or two would have been a welcome change).  We will pass the above commentary on to the hotel.)_
 
