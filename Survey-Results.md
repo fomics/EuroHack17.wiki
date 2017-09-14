@@ -6,7 +6,7 @@ A ten-question survey was distributed to all EuroHack17 participants, split into
 
 * 17 out of 20 had "excellent" or "good" parallel programming experience.  They had background with many different parallel programming paradigms, generally OpenMP, MPI or Pthreads, or CUDA C, but a smaller number with TBB, CoArray Fortran, OpenCL, CUDA Fortran, or GPU-accelerated libraries.
 
-* Only 2 had tried out the online-training offered by NVIDIA. _Organizer's note:  We need to try harder to offer this much earlier to the participants: 1 or 2 weeks before the hackathon is not sufficient._
+* Only 2 had tried out the online-training offered by NVIDIA. _(Organizer's note:  We need to try harder to offer this much earlier to the participants: 1 or 2 weeks before the hackathon is not sufficient.)_
 
 The teams were expected to draft a strategy **before the hackathon** for porting to GPUs.  The approaches they chose were:
 
@@ -14,9 +14,9 @@ The teams were expected to draft a strategy **before the hackathon** for porting
 
 * OpenACC was nearly as popular, with 6 responses for OpenACC+Fortran and 2 for OpenACC+C/C++
 
-* Only a few responses for "CUDA-accelerated libraries (_Organizer's note: essentially 2 teams_), CUDAFortran (1 response).
+* Only a few responses for "CUDA-accelerated libraries _(Organizer's note: essentially 2 teams)_, CUDAFortran (1 response).
 
-* 5 responses of "did not try to port to GPUs before hackathon" indicate that the participants might not have started porting, or did not even choose a strategy.  _ Organizer's note: we did go to great length to connect the mentors with the teams about a month before the hackathon, but there is the possibility that that contact was not sufficient._
+* 5 responses of "did not try to port to GPUs before hackathon" indicate that the participants might not have started porting, or did not even choose a strategy.  _(Organizer's note: we did go to great length to connect the mentors with the teams about a month before the hackathon, but there is the possibility that that contact was not sufficient.)_
 
 Surprisingly most of the participants did _not_ hear about the hackathon through CSCS announcements or event page, or the ORNL hackathon page, a surprise for us.  12 out of 20 reported essentially "word of mouth".  
 
