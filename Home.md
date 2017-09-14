@@ -17,6 +17,8 @@ This page contains material for the EuroHack17 OpenACC hackathon, held Sep 4-8, 
 
 [[Performance Profiling]]
 
+[[Survey Results]]
+
 ****
 ## Resources:
 * [SLACK](https://eurohack17.slack.com)
