@@ -1,8 +1,8 @@
 Survey responses as of 14.09.2017:  20
 
-A ten-question survey was distributed to all EuroHack17 participants, split into 6 questions about the pre-hackathon experiences and preparation, and 4 on the hackathon week itself.  Here a some key results
+A ten-question survey was distributed to all EuroHack17 participants, split into 6 questions about the pre-hackathon experiences and preparation, and 4 on the hackathon week itself.  Here a some key results.
 
-* The hackathon participants had varying levels of experience in GPU programming with 4 each responding they were "experienced" or "intermediate" and 6 each claiming to be "somewhat" experienced or "inexperienced"
+* The hackathon participants had varying levels of experience in GPU programming with 4 each responding they were "experienced" or "intermediate" and 6 each claiming to be "somewhat" experienced or "inexperienced".
 
 * 17 out of 20 had "excellent" or "good" parallel programming experience.  They had background with many different parallel programming paradigms, generally OpenMP, MPI or Pthreads, or CUDA C, but a smaller number with TBB, CoArray Fortran, OpenCL, CUDA Fortran, or GPU-accelerated libraries.
 
