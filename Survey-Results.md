@@ -6,9 +6,7 @@ A ten-question survey was distributed to all EuroHack17 participants, split into
 
 * 17 out of 20 had "excellent" or "good" parallel programming experience.  They had background with many different parallel programming paradigms, generally OpenMP, MPI or Pthreads, or CUDA C, but a smaller number with TBB, CoArray Fortran, OpenCL, CUDA Fortran, or GPU-accelerated libraries.
 
-* Only 2 had tried out the online-training offered by NVIDIA. 
-
-_Organizer's note:  We need to try harder to offer this much earlier to the participants: 1 or 2 weeks before the hackathon is not sufficient._
+* Only 2 had tried out the online-training offered by NVIDIA. _Organizer's note:  We need to try harder to offer this much earlier to the participants: 1 or 2 weeks before the hackathon is not sufficient._
 
 The teams were expected to draft a plan **before the hackathon** for porting to GPUs.  The approaches they chose were:
 
