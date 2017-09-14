@@ -1,6 +1,8 @@
 Survey responses as of 14.09.2017:  20
 
-A ten-question survey was distributed to all EuroHack17 participants, split into 6 questions about the pre-hackathon experiences and preparation, and 4 on the hackathon week itself.  Here a some key results.
+A ten-question survey was distributed to all EuroHack17 participants, split into 6 questions about the pre-hackathon experiences and preparation, and 4 on the hackathon week itself. 
+
+## Pre-hackathon questions 
 
 * The hackathon participants had varying levels of experience in GPU programming with 4 each responding they were "experienced" or "intermediate" and 6 each claiming to be "somewhat" experienced or "inexperienced".
 
@@ -22,7 +24,7 @@ Surprisingly most of the participants did _not_ hear about the hackathon through
 
 _(Organizer's note: this year, in contrast to 2016, we made an extensive effort to "spread the word" by notifying colleagues about the hackathon, and also suggesting it directly to teams we felt had good promise for GPUs.  This made all the difference: 15 applications in 2017 (10 accepted) compared to 5 applications in 2016 (5 accepted).  We will continue this "full court press" for the next hackathon.)_
 
-The questions about the hackathon itself were simple.
+## Hackathon questions
 
 ### What did we do right?
 
