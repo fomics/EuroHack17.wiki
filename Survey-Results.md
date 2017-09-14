@@ -8,7 +8,7 @@ A ten-question survey was distributed to all EuroHack17 participants, split into
 
 * Only 2 had tried out the online-training offered by NVIDIA. _Organizer's note:  We need to try harder to offer this much earlier to the participants: 1 or 2 weeks before the hackathon is not sufficient._
 
-The teams were expected to draft a plan **before the hackathon** for porting to GPUs.  The approaches they chose were:
+The teams were expected to draft a strategy **before the hackathon** for porting to GPUs.  The approaches they chose were:
 
 * The most popular paradigm was CUDA C++, used by over half of the participants.
 
