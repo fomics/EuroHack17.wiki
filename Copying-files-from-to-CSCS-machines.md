@@ -1,14 +1,14 @@
-### Method 1:  Copy to the /project/hack15 directory which is mounted on Ela and Piz Daint (host nodes)
+### Method 1:  Copy to the home directory which is mounted on Ela and Piz Daint (host nodes)
 
-`scp files hckXX@ela.cscs.ch:/project/hck`
+`scp files hckXX@ela.cscs.ch:~`
 
-Beware: we all share this directory!  Create a subdirectory therein.
+Beware: quotas apply. A different solution is required.
 
 ### Method 2: Hop over ELA to/from the /scratch partition on Piz Daint (available on host and compute nodes)
 
-`tar -zcvf - files | ssh ela.cscs.ch "ssh daint \"cd /scratch/daint/username; tar -zxvf -\""`
+`tar -zcvf - files | ssh ela.cscs.ch "ssh daint \"cd /scratch/snx1600/username; tar -zxvf -\""`
 
-`ssh ela.cscs.ch "ssh daint \"cd /scratch/daint/username; tar -zcvf - files\"" | tar -zxvf -`
+`ssh ela.cscs.ch "ssh daint \"cd /scratch/snx1600/username; tar -zcvf - files\"" | tar -zxvf -`
 
 ### Method 3:  Copying with GridFTP.  
 
